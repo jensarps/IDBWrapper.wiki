@@ -45,7 +45,7 @@ ___
 ##getAll
 
 ```javascript
-getAll: function(/*Function?*/onSuccess, /*Function?*/onError)
+getAll(/*Function?*/onSuccess, /*Function?*/onError)
 ```
 
 `onSuccess` will be called if the getAll operation was successful, and it will receive an Array of
@@ -58,7 +58,7 @@ ___
 ##remove
 
 ```javascript
-remove: function(/*keyPath value*/ key, /*Function?*/onSuccess, /*Function?*/onError)
+remove(/*keyPath value*/ key, /*Function?*/onSuccess, /*Function?*/onError)
 ```
 
 `key` is the keyPath property value (the id) of the object to remove. `onSuccess` will be called if
@@ -78,7 +78,7 @@ ___
 ##clear
 
 ```javascript
-clear: function(/*Function?*/onSuccess, /*Function?*/onError)
+clear(/*Function?*/onSuccess, /*Function?*/onError)
 ```
 
 `onSuccess` will be called if the clear operation was successful. `onError` will be called if the clear
