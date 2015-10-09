@@ -46,7 +46,7 @@ that property. If you want to use out-of-line keys, you must set this  property 
 `autoIncrement` is a boolean and toggles, well, auto-increment on or off. You
 can leave it to true, even if you do provide your own ids.
 
-`indexes` is an array of objects defining indexes (see below for details on indexes).
+`indexes` is an array of objects defining indexes (see the [Indexes page](Indexes) for details).
 
 `onError` gets called if an error occurred while trying to open the store. It
 receives the error instance as only argument.
