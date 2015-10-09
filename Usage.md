@@ -30,25 +30,25 @@ properties are optional):
 }
 ```
 
-'storeName' is the name of the store: for different stores, use different names.
+`storeName` is the name of the store: for different stores, use different names.
 
-'storePrefix' is an additional prefix; the created database will finally have
+`storePrefix` is an additional prefix; the created database will finally have
 the name "storePrefix+storeName". You can safely ignore this property, but if
 you want to have full control over the IDB name, you can pass your own prefix.
 
-'dbVersion' is the version number of your store. You'll only have to provide
+`dbVersion` is the version number of your store. You'll only have to provide
 this if you change the structure of the store at a later time.
 
-'keyPath' is the name of the property to be used as key index. If `autoIncrement` is set to true,
+`keyPath` is the name of the property to be used as key index. If `autoIncrement` is set to true,
 the database will automatically add a unique key to the keyPath index when storing objects missing
 that property. If you want to use out-of-line keys, you must set this  property to `null` (see below for details on out-of-line keys).
 
-'autoIncrement' is a boolean and toggles, well, auto-increment on or off. You
+`autoIncrement` is a boolean and toggles, well, auto-increment on or off. You
 can leave it to true, even if you do provide your own ids.
 
-'indexes' is an array of objects defining indexes (see below for details on indexes).
+`indexes` is an array of objects defining indexes (see below for details on indexes).
 
-'onError' gets called if an error occurred while trying to open the store. It
+`onError` gets called if an error occurred while trying to open the store. It
 receives the error instance as only argument.
 
 As an alternative to passing a ready handler as second argument, you can also
