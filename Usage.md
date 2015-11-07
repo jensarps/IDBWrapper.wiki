@@ -67,3 +67,16 @@ parameter will be used.
 ### Out-of-line Keys
 
 IDBWrapper supports working with out-of-line keys. This is a feature of IndexedDB, and it means that an object's identifier is not kept on the object itself. Usually, you'll want to go with the default way, using in-line keys. If you, however, want to use out-of-line keys, note that the `put()` and `batch()` methods behave differently, and that the `autoIncrement` property has no effect – you MUST take care of the ids yourself!
+
+### Defining implementation preference, a.k.a. _Make IDBWrapper Use the Shim_
+
+In certain situations you will want IDBWrapper to prefer a specific IndexedDB implementation. E.g. if you build an iOS app with Cordova, and you want to outgo Safari's buggy implementation, you want to make IDBWrapper use the shim instead of the native impl. To do so, you can change the implementation preference in the constructor (in this example, we tell IDBWrapper to just use the shim):
+
+```javascript
+
+var myStore = new IDBStore({
+  storeName: 'my-ios-store',
+  implementationPreference: ['shimIndexedDB'] // thx Apple
+});
+```
+
