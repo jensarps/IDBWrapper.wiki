@@ -25,6 +25,12 @@ properties are optional):
   keyPath: 'id',
   autoIncrement: true,
   indexes: [],
+  implementationPreference: [
+    'indexedDB',
+    'webkitIndexedDB',
+    'mozIndexedDB',
+    'shimIndexedDB'
+  ],
   onStoreReady: function(){},
   onError: function(error){ throw error; }
 }
@@ -47,6 +53,8 @@ that property. If you want to use out-of-line keys, you must set this  property 
 can leave it to true, even if you do provide your own ids.
 
 `indexes` is an array of objects defining indexes (see the [Indexes page](Indexes) for details).
+
+`implementationPreference` is an array of strings containing the implementations to check for availability.
 
 `onError` gets called if an error occurred while trying to open the store. It
 receives the error instance as only argument.
