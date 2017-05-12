@@ -1,6 +1,6 @@
 IDBWrapper allows to run a single method when dealing with multiple objects. All methods in this section return the `IDBTransaction` they open.
 
-##getBatch
+## getBatch
 
 ```javascript
 getBatch(/*Array*/keyArray, /*Function?*/onSuccess, /*Function?*/onError, /*String?*/arrayType)
@@ -60,7 +60,7 @@ myStore.getBatch([1, 5, 2], function (data) { … }, onError, arrayType);
 ___
 
 
-##putBatch
+## putBatch
 
 ```javascript
 putBatch(/*Array*/dataArray, /*Function?*/onSuccess, /*Function?*/onError)
@@ -77,7 +77,7 @@ The `putBatch` method does not support out-of-line keys. If you need to store mu
 ___
 
 
-##removeBatch
+## removeBatch
 
 ```javascript
 removeBatch(/*Array*/keyArray, /*Function?*/onSuccess, /*Function?*/onError)
@@ -88,7 +88,7 @@ removeBatch(/*Array*/keyArray, /*Function?*/onSuccess, /*Function?*/onError)
 ---
 
 
-#batch
+## batch
 
 ```javascript
 batch(/*Array*/operations, /*Function?*/onSuccess, /*Function?*/onError)
