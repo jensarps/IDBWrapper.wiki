@@ -37,7 +37,7 @@ In addition, there are still some convenience methods available:
 ___
 
 
-###hasIndex
+## hasIndex
 
 ```javascript
 hasIndex: function(/*String*/ indexName)
@@ -47,7 +47,7 @@ Return true if an index with the given name exists in the store, false if not.
 
 ___
 
-##getIndexList
+## getIndexList
 
 ```javascript
 getIndexList: function()
