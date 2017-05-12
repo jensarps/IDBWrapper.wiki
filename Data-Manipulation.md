@@ -2,7 +2,7 @@ Use the following methods to read and write data (all methods in this section re
 
 ___
 
-##put
+## put
 
 
 ```javascript
@@ -28,7 +28,7 @@ The `onSuccess` and `onError` arguments remain optional.
 ___
 
 
-##get
+## get
 
 ```javascript
 get(/*keyPath value*/ key, /*Function?*/onSuccess, /*Function?*/onError)
@@ -42,7 +42,7 @@ if the get operation failed and it will receive the error event object as first 
 ___
 
 
-##getAll
+## getAll
 
 ```javascript
 getAll(/*Function?*/onSuccess, /*Function?*/onError)
@@ -55,7 +55,7 @@ the getAll operation failed and it will receive the error event object as first 
 ___
 
 
-##remove
+## remove
 
 ```javascript
 remove(/*keyPath value*/ key, /*Function?*/onSuccess, /*Function?*/onError)
@@ -75,7 +75,7 @@ and only argument.
 ___
 
 
-##clear
+## clear
 
 ```javascript
 clear(/*Function?*/onSuccess, /*Function?*/onError)
