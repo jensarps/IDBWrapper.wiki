@@ -3,7 +3,7 @@ To run queries, IDBWrapper provides a `query()` and an `iterate()` method. To cr
 ___
 
 
-##iterate
+## iterate
 
 
 ```javascript
@@ -39,7 +39,7 @@ The `offset` property defaults to `0` and is used to skip the provided number of
 ___
 
 
-##query
+## query
 
 
 ```javascript
@@ -71,7 +71,7 @@ The `offset` property defaults to `0` and is used to skip the provided number of
 
 ___
 
-##makeKeyRange
+## makeKeyRange
 
 
 ```javascript
@@ -95,7 +95,7 @@ The `keyRangeOptions` object must have one or more of the following properties:
 ___
 
 
-##count
+## count
 
 
 ```javascript
